@@ -23,8 +23,8 @@ sim-eng-ii
 ┃   ┗━━ Toshiba Cambridge Research Lab      - R&D CASE Student 
 ┃
 ┣━━ education
-┃   ┣━━ Oxford Uni.                         - Systems architecture, OOP & Design
-┃   ┣━━ Imperial College                    - Physics, mathematical physics (QFT)
+┃   ┣━━ Oxford University                   - Systems architecture, OOP & Design
+┃   ┣━━ Imperial College London             - Physics, mathematical physics (QFT)
 ┃   ┗━━ London                              - Physics
 ┣━━ contributions
 ┃   ┣━━ marqov-sdk                          - A Python SDK for running quantum circuits across multiple hardware backends.
