@@ -25,7 +25,7 @@ sim-eng-ii
 ┣━━ education
 ┃   ┣━━ University of Oxford                - Systems architecture, OOP & Design
 ┃   ┣━━ Imperial College London             - Physics, mathematical physics (QFT)
-┃   ┣━━ University of Cambridge    
+┃   ┣━━ University of Cambridge             - 
 ┃   ┗━━ London                              - Physics
 ┣━━ contributions
 ┃   ┣━━ marqov-sdk                          - A Python SDK for running quantum circuits across multiple hardware backends.
