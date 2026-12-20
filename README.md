@@ -24,7 +24,7 @@ sim-eng-ii
 ┃
 ┣━━ education
 ┃   ┣━━ University of Oxford                - Systems architecture, OOP & Design
-┃   ┣━━ Imperial College London             - Physics, mathematical physics (QFT)
+┃   ┣━━ Imperial College London             - Theoretical and Mathematical Physics
 ┃   ┣━━ University of Cambridge             - 
 ┃   ┗━━ London                              - Physics
 ┣━━ contributions
